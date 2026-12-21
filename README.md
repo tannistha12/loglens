@@ -189,8 +189,6 @@ The project owner reports successful manual checks for MongoDB Atlas connectivit
 
 ## Screenshots
 
-Add current screenshots before submission or publishing:
-
 - **Dashboard:** ![Dashboard](screenshots/dashboard.png)
 - **Upload Screen:** ![Upload](screenshots/upload.png)
 - **Analysis Screen:** ![Analysis](screenshots/analysis_1.png)
