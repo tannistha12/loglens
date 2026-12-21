@@ -201,6 +201,8 @@ The project owner reports successful manual checks for MongoDB Atlas connectivit
   ![Analysis](screenshots/analysis_2.png)
   ![Analysis](screenshots/analysis_3.png)
 - **Analysis History:** ![Analysis History](screenshots/history.png)
+- **MongoDB Atlas:** ![MongoDB](screenshots/mongo_atlas.png)
+  ![MongoDB](screenshots/clusters.png)
   
 ## Known limitations and future improvements
 
