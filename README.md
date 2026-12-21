@@ -2,6 +2,12 @@
 
 **LogLens turns application logs into a focused incident view.** Upload a CSV, JSON, or JSONL file to inspect error volume over time, identify statistically unusual spikes, group recurring error messages, and retain the analysis in MongoDB for later review.
 
+## CodeZero Usage
+
+See [CodeZero Usage Documentation](CODEZERO_USAGE.md)
+for the four documented activities, implementation
+decisions, verification results, and outcomes.
+
 This project was built for the **Frigga Cloud Software Developer Intern assessment**. It addresses a common observability problem: large, noisy log exports make it difficult to spot when errors increased, which patterns repeat, and which services are affected.
 
 ## Features
