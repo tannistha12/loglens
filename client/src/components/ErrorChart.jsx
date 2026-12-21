@@ -8,22 +8,25 @@ const fmtTime = (t, bucketMs) => {
 
 export default function ErrorChart({ points, bucketMs }) {
   const data = points.map((p) => ({ ...p, t: new Date(p.time).getTime() }));
+  if (!data.length) return <div className="chart-empty">No timeline events are available for this analysis.</div>;
   return (
-    <div style={{ width: "100%", height: 320 }}>
+    <div className="chart-wrap">
       <ResponsiveContainer>
-        <LineChart data={data} margin={{ top: 10, right: 16, bottom: 0, left: -10 }}>
-          <CartesianGrid stroke="#d5dede" vertical={false} />
-          <XAxis dataKey="t" type="number" scale="time" domain={["dataMin", "dataMax"]} tickFormatter={(t) => fmtTime(t, bucketMs)} tick={{ fontSize: 12 }} />
-          <YAxis allowDecimals={false} tick={{ fontSize: 12 }} />
+        <LineChart data={data} margin={{ top: 14, right: 16, bottom: 2, left: -10 }}>
+          <CartesianGrid stroke="var(--chart-grid)" strokeDasharray="3 5" vertical={false} />
+          <XAxis dataKey="t" type="number" scale="time" domain={["dataMin", "dataMax"]} tickFormatter={(t) => fmtTime(t, bucketMs)} tick={{ fontSize: 11, fill: "var(--chart-label)" }} axisLine={false} tickLine={false} />
+          <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: "var(--chart-label)" }} axisLine={false} tickLine={false} />
           <Tooltip
+            contentStyle={{ background: "var(--tooltip-bg)", border: "1px solid var(--line)", borderRadius: 10, color: "var(--ink)" }}
+            labelStyle={{ color: "var(--muted)" }}
             labelFormatter={(t) => new Date(t).toISOString().replace("T", " ").slice(0, 16) + " UTC"}
             formatter={(v, _n, item) => [v, item.payload.anomaly ? "Errors (spike)" : "Errors"]}
           />
           <Line
-            type="monotone" dataKey="errorCount" stroke="#1b6b7a" strokeWidth={2} isAnimationActive={false}
+            type="monotone" dataKey="errorCount" stroke="var(--teal)" strokeWidth={2.5} activeDot={{ r: 5, fill: "var(--teal)", stroke: "var(--panel)", strokeWidth: 2 }} isAnimationActive
             dot={(p) =>
               p.payload.anomaly
-                ? <circle key={p.index} cx={p.cx} cy={p.cy} r={5} fill="#d7263d" stroke="#fff" strokeWidth={1.5} />
+                ? <circle key={p.index} cx={p.cx} cy={p.cy} r={5} fill="var(--danger)" stroke="var(--panel)" strokeWidth={2} />
                 : <g key={p.index} />
             }
           />
