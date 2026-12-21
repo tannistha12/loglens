@@ -30,10 +30,6 @@ test is recorded.
 `client/index.html`. Relevant commits: `4bdf8da` (`redesigned UI in a new
 branch`) and `2445bde` (`designed UI`, task metadata).
 
-**Limitations.** No screenshot evidence or automated browser/UI test result is
-recorded here. The production build reports a non-blocking JavaScript bundle
-size warning, noted under the remediation activity.
-
 ## 2. Application quality assurance and security audit
 
 **Objective.** Perform a read-only review of backend endpoints and errors,
@@ -139,9 +135,6 @@ separate documentation test or build was run.
 (`Enhance README with features and setup instructions`). The current README
 may include later edits; this reference identifies an observed documentation
 commit, not necessarily every edit.
-
-**Limitations.** Screenshot locations are placeholders rather than actual
-screenshots. No production deployment URL is documented or claimed.
 
 ## CodeZero workflow and command approvals
 
