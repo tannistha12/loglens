@@ -191,10 +191,13 @@ The project owner reports successful manual checks for MongoDB Atlas connectivit
 
 Add current screenshots before submission or publishing:
 
-- **Upload screen:** `<!-- TODO: add upload-screen screenshot -->`
-- **Analysis dashboard:** `<!-- TODO: add dashboard screenshot -->`
-- **Analysis history:** `<!-- TODO: add history screenshot -->`
-
+- **Dashboard:** ![Dashboard](screenshots/dashboard.png)
+- **Upload Screen:** ![Upload](screenshots/upload.png)
+- **Analysis Screen:** ![Analysis](screenshots/analysis_1.png)
+  ![Analysis](screenshots/analysis_2.png)
+  ![Analysis](screenshots/analysis_3.png)
+- **Analysis History:** ![Analysis History](screenshots/history.png)
+  
 ## Known limitations and future improvements
 
 - The API currently has no authentication, authorization, or per-user analysis isolation.
