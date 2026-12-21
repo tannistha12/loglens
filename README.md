@@ -7,7 +7,7 @@ groups recurring errors, writes a plain-English incident summary and saves every
 
 ## Run it
 
-Prerequisites: Node 18+ and MongoDB running locally (or an Atlas URI).
+Prerequisites: Node.js 20.19.0+ and MongoDB running locally (or an Atlas URI).
 
 ```bash
 npm run install:all          # installs server and client packages
@@ -18,7 +18,8 @@ npm run client               # terminal 2: UI  on http://localhost:5173
 
 Edit `server/.env` if your MongoDB is not at `mongodb://127.0.0.1:27017/loglens`.
 
-Try the analysis without a database: `npm --prefix server run test:analysis`.
+Try the analysis and parser regression checks without a database: `npm --prefix server run test:analysis`.
+Verify configured MongoDB Atlas connectivity and analysis create/read/delete operations with `node server/scripts/atlasSmokeTest.js`.
 
 ## How spike detection works
 
